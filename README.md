@@ -62,8 +62,9 @@ This GitHub tracks my journey from beginner → professional.
 ---
 
 ## 📫 Contact  
-**Email:** your-email-here  
-**LinkedIn:** your-link-here  
+**Email:** tenisha.holmes22@gmail.com 
+**LinkedIn:** www.linkedin.com/in/holmes-tenisham
+
 
 💡 *Open to entry-level roles: SOC Analyst, Cybersecurity Analyst, IT Support, Help Desk, Security Operations.*
 
